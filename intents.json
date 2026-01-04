@@ -1,0 +1,258 @@
+{
+  "intents": [
+
+    {
+      "tag": "salam",
+      "patterns": [
+        "halo",
+        "hai",
+        "halo chatbot",
+        "hai bot",
+        "selamat pagi",
+        "selamat siang",
+        "selamat malam",
+        "assalamualaikum"
+      ],
+      "responses": [
+        "Halo! Ada yang bisa aku bantu?",
+        "Hai, semangat kuliahnya ya!",
+        "Halo mahasiswa pejuang deadline 👋"
+      ]
+    },
+
+    {
+      "tag": "deadline",
+      "patterns": [
+        "deadline besok",
+        "tugas deadline hari ini",
+        "deadline mepet",
+        "kejar deadline",
+        "tugas belum selesai padahal deadline",
+        "besok harus ngumpulin tugas",
+        "tugas numpuk deadline dekat",
+        "deadline sudah dekat"
+      ],
+      "responses": [
+        "Fokus kerjakan bagian terpenting dulu.",
+        "Kerangka dulu, isi belakangan.",
+        "Kerjakan semampunya, jangan perfeksionis."
+      ]
+    },
+
+    {
+      "tag": "bingung_tugas",
+      "patterns": [
+        "bingung ngerjain tugas",
+        "tidak paham tugas",
+        "tugas susah",
+        "aku bingung tugas ini",
+        "nggak ngerti harus mulai dari mana",
+        "tugasnya ribet",
+        "tugas ini bikin pusing",
+        "aku nggak paham maksud tugasnya"
+      ],
+      "responses": [
+        "Coba pecah tugas jadi bagian kecil.",
+        "Mulai dari yang kamu pahami dulu.",
+        "Baca ulang soal dengan pelan."
+      ]
+    },
+
+    {
+      "tag": "estimasi_waktu",
+      "patterns": [
+        "berapa lama ngerjain tugas",
+        "estimasi waktu makalah",
+        "berapa jam ngerjain laporan",
+        "tugas ini butuh waktu berapa lama",
+        "estimasi pengerjaan tugas",
+        "butuh waktu berapa lama ngerjain ppt"
+      ],
+      "responses": [
+        "Makalah 5 halaman biasanya 3–5 jam.",
+        "PPT standar sekitar 1–2 jam.",
+        "Kerjakan bertahap supaya tidak capek."
+      ]
+    },
+
+    {
+      "tag": "manajemen_waktu",
+      "patterns": [
+        "cara mengatur waktu",
+        "manajemen waktu mahasiswa",
+        "bagi waktu kuliah dan tugas",
+        "cara atur jadwal kuliah",
+        "susah bagi waktu",
+        "jadwal kuliah padat"
+      ],
+      "responses": [
+        "Gunakan to-do list harian.",
+        "Prioritaskan tugas dengan deadline terdekat.",
+        "Kerjakan tugas sedikit tapi konsisten."
+      ]
+    },
+
+    {
+      "tag": "malas",
+      "patterns": [
+        "malas ngerjain tugas",
+        "lagi mager",
+        "nggak ada motivasi",
+        "pengen rebahan terus",
+        "males banget hari ini",
+        "tidak semangat belajar"
+      ],
+      "responses": [
+        "Mulai 10 menit dulu saja.",
+        "Setelah mulai biasanya rasa malas berkurang.",
+        "Hadiahkan diri sendiri setelah selesai."
+      ]
+    },
+
+    {
+      "tag": "begadang",
+      "patterns": [
+        "begadang ngerjain tugas",
+        "cara begadang sehat",
+        "begadang tapi tetap fokus",
+        "sering begadang karena tugas",
+        "begadang malam ini"
+      ],
+      "responses": [
+        "Minum air putih yang cukup.",
+        "Hindari begadang terlalu sering.",
+        "Istirahat 5 menit setiap 1 jam."
+      ]
+    },
+
+    {
+      "tag": "stress",
+      "patterns": [
+        "stress kuliah",
+        "kuliah bikin stress",
+        "banyak tugas bikin stress",
+        "aku capek mental",
+        "tekanan kuliah berat",
+        "kuliah melelahkan"
+      ],
+      "responses": [
+        "Istirahat sejenak juga penting.",
+        "Kamu tidak sendirian, banyak yang merasakan hal sama.",
+        "Lakukan satu hal kecil dulu."
+      ]
+    },
+
+    {
+      "tag": "prokrastinasi",
+      "patterns": [
+        "sering menunda tugas",
+        "suka prokrastinasi",
+        "menunda ngerjain tugas",
+        "nanti nanti terus",
+        "susah mulai tugas"
+      ],
+      "responses": [
+        "Mulai dari tugas paling kecil.",
+        "Pasang timer 25 menit (Pomodoro).",
+        "Kerjakan tanpa mikir hasil dulu."
+      ]
+    },
+
+    {
+      "tag": "skripsi",
+      "patterns": [
+        "skripsi susah",
+        "bingung skripsi",
+        "mulai skripsi dari mana",
+        "skripsi bikin stres",
+        "takut skripsi"
+      ],
+      "responses": [
+        "Mulai dari outline skripsi.",
+        "Diskusi rutin dengan dosen pembimbing.",
+        "Kerjakan sedikit tapi konsisten."
+      ]
+    },
+
+    {
+      "tag": "presentasi",
+      "patterns": [
+        "takut presentasi",
+        "gugup presentasi",
+        "tips presentasi",
+        "cara presentasi yang baik",
+        "presentasi besok"
+      ],
+      "responses": [
+        "Latihan 2–3 kali sebelum presentasi.",
+        "Gunakan poin singkat di slide.",
+        "Tarik napas sebelum mulai."
+      ]
+    },
+
+    {
+      "tag": "nilai",
+      "patterns": [
+        "nilai jelek",
+        "takut nilai turun",
+        "nilai kuliah buruk",
+        "ingin nilai bagus",
+        "cara ningkatin nilai"
+      ],
+      "responses": [
+        "Perbaiki di tugas dan kehadiran.",
+        "Aktif bertanya saat kelas.",
+        "Belajar dari kesalahan sebelumnya."
+      ]
+    },
+
+    {
+      "tag": "motivasi",
+      "patterns": [
+        "butuh motivasi",
+        "capek kuliah",
+        "ingin menyerah",
+        "lelah kuliah",
+        "pengen nyerah"
+      ],
+      "responses": [
+        "Kamu sudah sejauh ini, jangan berhenti.",
+        "Pelan-pelan tapi tetap jalan.",
+        "Istirahat boleh, menyerah jangan."
+      ]
+    },
+
+    {
+      "tag": "terima_kasih",
+      "patterns": [
+        "terima kasih",
+        "makasih",
+        "thanks",
+        "terimakasih chatbot",
+        "makasih ya"
+      ],
+      "responses": [
+        "Sama-sama!",
+        "Semangat terus kuliahnya!",
+        "Senang bisa membantu 😊"
+      ]
+    },
+
+    {
+      "tag": "penutup",
+      "patterns": [
+        "dadah",
+        "bye",
+        "sampai jumpa",
+        "keluar",
+        "exit"
+      ],
+      "responses": [
+        "Sampai jumpa!",
+        "Semoga harimu menyenangkan!",
+        "Good luck dengan tugasmu!"
+      ]
+    }
+
+  ]
+}
